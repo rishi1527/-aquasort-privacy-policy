@@ -5,727 +5,404 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — AquaSort</title>
   <meta name="description" content="Privacy Policy for AquaSort (Offline V1) by SolankiSoftware." />
-  <meta name="theme-color" content="#0284c7" />
+  <meta name="theme-color" content="#0b1526" />
   <meta property="og:title" content="Privacy Policy — AquaSort" />
   <meta property="og:description" content="Privacy Policy for the offline, ad-free AquaSort puzzle game by SolankiSoftware." />
   <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230284c7'%3E%3Cpath d='M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230369a1' stroke-width='1.8'%3E%3Crect x='7' y='3' width='10' height='18' rx='5'/%3E%3Cpath d='M7 11h10M7 15h10'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --bg: #f6f8fc;
-      --surface: #ffffff;
-      --surface-alt: #f0f7ff;
-      --surface-muted: #f8fafc;
-      --text: #0f172a;
-      --text-muted: #475569;
-      --primary: #0284c7;
-      --primary-dark: #0369a1;
-      --accent: #4f46e5;
-      --border: #e2e8f0;
-      --success-bg: #ecfdf5;
-      --success-border: #a7f3d0;
-      --success-text: #065f46;
-      --info-bg: #eff6ff;
-      --info-border: #bfdbfe;
-      --info-text: #1e40af;
-      --radius-lg: 16px;
+      --bg-page: #f5f7fa;
+      --bg-surface: #ffffff;
+      --bg-raised: #eef3f8;
+      --bg-accent-soft: #f0f7fc;
+      --bg-summary: #f2f9f7;
+      --navy-base: #0b1526;
+      --navy-raised: #132238;
+      --navy-border: rgba(226, 232, 240, 0.16);
+      --navy-text: #f1f5f9;
+      --navy-secondary: #cbd5e1;
+      --navy-muted: #94a3b8;
+      --text-primary: #111827;
+      --text-secondary: #334155;
+      --text-muted: #526075;
+      --accent: #0369a1;
+      --accent-hover: #0c4a6e;
+      --accent-on-dark: #38bdf8;
+      --hairline: rgba(15, 23, 42, 0.09);
+      --hairline-strong: rgba(15, 23, 42, 0.15);
+      --border-accent: rgba(3, 105, 161, 0.24);
+      --summary-border: rgba(15, 118, 110, 0.24);
+      --summary-title: #0f5132;
+      --summary-text: #14532d;
+      --radius-sm: 8px;
       --radius-md: 12px;
-      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
-      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --radius-lg: 16px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --shadow-card: 0 1px 2px rgba(11, 21, 38, 0.05), 0 8px 24px rgba(11, 21, 38, 0.04);
     }
-
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      -webkit-text-size-adjust: 100%;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
       font-size: 16px;
+      line-height: 1.65;
+      font-weight: 400;
+      overflow-x: clip;
     }
-
     a {
-      color: var(--primary-dark);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    a:hover,
-    a:focus-visible {
       color: var(--accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      transition: color 150ms var(--ease), background-color 150ms var(--ease);
     }
-
-    .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 52%, #0284c7 100%);
-      color: #ffffff;
-      padding: 44px 20px 52px;
+    a:hover { color: var(--accent-hover); }
+    a:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 6px;
     }
-
-    .hero-inner {
-      max-width: 1040px;
-      margin: 0 auto;
-    }
-
-    .brand-row {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-
-    .brand-badge {
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .brand-name {
-      font-size: 0.95rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: #bae6fd;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(1.9rem, 4vw, 2.65rem);
-      line-height: 1.2;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .hero-subtitle {
-      margin: 0 0 24px;
-      max-width: 720px;
-      color: #e0f2fe;
-      font-size: 1.04rem;
-    }
-
-    .meta-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-      gap: 12px;
-    }
-
-    .meta-card {
-      background: rgba(255, 255, 255, 0.11);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: var(--radius-md);
-      padding: 12px 14px;
-    }
-
-    .meta-label {
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #bae6fd;
-      margin-bottom: 4px;
-    }
-
-    .meta-value {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: #ffffff;
-      word-break: break-word;
-    }
-
-    .meta-value a {
-      color: #ffffff;
-    }
-
-    .page-shell {
-      max-width: 1040px;
-      margin: -22px auto 48px;
-      padding: 0 16px;
-      display: grid;
-      grid-template-columns: 260px minmax(0, 1fr);
-      gap: 24px;
-      align-items: start;
-    }
-
-    .toc-card {
-      position: sticky;
-      top: 20px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .toc-title {
-      margin: 0 0 12px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-muted);
-    }
-
-    .toc-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .toc-list a {
-      display: block;
-      padding: 6px 10px;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      text-decoration: none;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .toc-list a:hover,
-    .toc-list a:focus-visible {
-      background: var(--surface-alt);
-      color: var(--primary-dark);
-    }
-
-    .content-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 32px;
-      box-shadow: var(--shadow-md);
-    }
-
-    .highlight-box {
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-bottom: 24px;
-      border: 1px solid var(--success-border);
-      background: var(--success-bg);
-      color: var(--success-text);
-    }
-
-    .highlight-box strong {
-      display: block;
-      margin-bottom: 4px;
-      font-size: 1rem;
-    }
-
-    .note-box {
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin: 18px 0;
-      border: 1px solid var(--info-border);
-      background: var(--info-bg);
-      color: var(--info-text);
-    }
-
-    section {
-      padding-top: 28px;
-      margin-top: 28px;
-      border-top: 1px solid var(--border);
-      scroll-margin-top: 20px;
-    }
-
-    section:first-of-type {
-      padding-top: 0;
-      margin-top: 0;
-      border-top: none;
-    }
-
-    h2 {
-      margin: 0 0 12px;
-      font-size: 1.35rem;
-      line-height: 1.3;
-      color: var(--text);
-    }
-
-    h3 {
-      margin: 20px 0 8px;
-      font-size: 1.05rem;
-      color: var(--text);
-    }
-
-    p {
-      margin: 0 0 14px;
-      color: var(--text);
-    }
-
-    ul,
-    ol {
-      margin: 0 0 16px;
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.88em;
-      background: var(--surface-muted);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 1px 6px;
+      font-size: 0.875em;
+      background: var(--bg-raised);
+      border: 1px solid var(--hairline);
+      border-radius: 8px;
+      padding: 2px 8px;
+      color: var(--text-primary);
+      overflow-wrap: anywhere;
       word-break: break-word;
     }
-
-    .table-wrap {
-      overflow-x: auto;
-      margin: 14px 0 18px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
+    .site-header {
+      background-color: var(--navy-base);
+      color: var(--navy-text);
+      border-bottom: 1px solid var(--navy-border);
+      padding: 24px 16px 28px;
     }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.94rem;
-      min-width: 520px;
+    .header-inner { max-width: 1080px; margin: 0 auto; }
+    .brand-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 10px;
+      background-color: var(--navy-raised); border: 1px solid var(--navy-border);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
     }
-
-    th,
-    td {
-      text-align: left;
-      padding: 12px 14px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
+    .brand-meta { min-width: 0; }
+    .brand-publisher { margin: 0; font-size: 14px; font-weight: 500; line-height: 1.3; color: var(--navy-text); }
+    .brand-release { margin: 2px 0 0; font-size: 13px; line-height: 1.3; color: var(--accent-on-dark); }
+    h1 { margin: 0 0 12px; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; color: var(--navy-text); }
+    .header-summary { margin: 0 0 20px; max-width: 66ch; font-size: 15px; line-height: 1.6; color: var(--navy-secondary); }
+    .header-summary code { background: var(--navy-raised); border-color: var(--navy-border); color: var(--navy-text); }
+    .meta-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .meta-item { background-color: var(--navy-raised); border: 1px solid var(--navy-border); border-radius: var(--radius-md); padding: 12px 16px; min-width: 0; }
+    .meta-label { display: block; font-size: 12px; line-height: 16px; font-weight: 500; color: var(--navy-muted); margin-bottom: 4px; }
+    .meta-value { display: block; font-size: 14px; line-height: 20px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--navy-text); overflow-wrap: anywhere; }
+    .meta-value a { color: var(--accent-on-dark); display: inline-flex; align-items: center; min-height: 44px; padding: 8px 0; }
+    .meta-value a:hover { color: var(--navy-text); }
+    .meta-value a:focus-visible { outline-color: var(--accent-on-dark); }
+    .layout-shell {
+      max-width: 1080px; margin: 0 auto; padding: 20px 16px 40px;
+      display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px;
     }
-
-    th {
-      background: var(--surface-alt);
-      font-weight: 700;
-      color: var(--text);
+    .mobile-nav { background: var(--bg-surface); border: 1px solid var(--hairline-strong); border-radius: var(--radius-md); box-shadow: var(--shadow-card); }
+    .mobile-nav-trigger {
+      list-style: none; display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; min-height: 48px; padding: 12px 16px; cursor: pointer; user-select: none;
+      font-size: 15px; font-weight: 500; color: var(--text-primary);
     }
-
-    tr:last-child td {
-      border-bottom: none;
+    .mobile-nav-trigger::-webkit-details-marker { display: none; }
+    .mobile-nav-label { display: flex; align-items: center; gap: 8px; }
+    .mobile-nav-count { font-size: 13px; font-variant-numeric: tabular-nums; color: var(--text-muted); font-weight: 400; }
+    .mobile-nav-chevron { width: 18px; height: 18px; flex-shrink: 0; color: var(--text-muted); transition: transform 180ms var(--ease); }
+    .mobile-nav[open] .mobile-nav-chevron { transform: rotate(180deg); }
+    .mobile-nav-list {
+      list-style: none; margin: 0; padding: 8px 8px 12px; border-top: 1px solid var(--hairline);
+      display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px;
     }
-
-    .contact-panel {
-      background: var(--surface-alt);
-      border: 1px solid #bae6fd;
-      border-radius: var(--radius-md);
-      padding: 18px 20px;
-      margin-top: 12px;
+    .desktop-toc { display: none; }
+    .nav-link {
+      display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 12px;
+      border-radius: var(--radius-sm); font-size: 14px; line-height: 20px; font-weight: 500;
+      color: var(--text-secondary); text-decoration: none;
     }
-
-    .contact-panel p:last-child {
-      margin-bottom: 0;
+    .nav-link:hover, .nav-link:active { background-color: var(--bg-accent-soft); color: var(--accent); }
+    .nav-num { width: 22px; flex-shrink: 0; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--text-muted); }
+    .nav-link:hover .nav-num { color: var(--accent); }
+    .doc-surface {
+      background: var(--bg-surface); border: 1px solid var(--hairline); border-radius: var(--radius-lg);
+      padding: 20px 16px 24px; box-shadow: var(--shadow-card); min-width: 0;
     }
-
-    footer {
-      max-width: 1040px;
-      margin: 0 auto 40px;
-      padding: 0 16px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.88rem;
+    .summary-callout {
+      background: var(--bg-summary); border: 1px solid var(--summary-border);
+      border-left: 3px solid var(--summary-title); border-radius: var(--radius-md);
+      padding: 16px; margin-bottom: 24px;
     }
-
-    @media (max-width: 880px) {
-      .page-shell {
-        grid-template-columns: 1fr;
-        margin-top: -16px;
-      }
-
-      .toc-card {
-        position: static;
-        padding: 16px;
-      }
-
-      .toc-list {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-
-      .toc-list a {
-        background: var(--surface-muted);
-        border: 1px solid var(--border);
-        font-size: 0.85rem;
-      }
+    .summary-callout-title { margin: 0 0 8px; font-size: 15px; font-weight: 600; color: var(--summary-title); }
+    .summary-callout p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--summary-text); }
+    .note-callout { background: var(--bg-accent-soft); border: 1px solid var(--border-accent); border-left: 3px solid var(--accent); border-radius: var(--radius-md); padding: 16px; margin: 16px 0 0; }
+    .note-callout p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-secondary); }
+    .note-callout strong { color: var(--text-primary); font-weight: 600; }
+    section { padding-top: 24px; margin-top: 24px; border-top: 1px solid var(--hairline); scroll-margin-top: 20px; }
+    section:first-of-type { padding-top: 0; margin-top: 0; border-top: none; }
+    .section-heading { display: flex; align-items: baseline; gap: 12px; margin: 0 0 12px; font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--text-primary); min-width: 0; }
+    .section-heading > span:last-child { min-width: 0; overflow-wrap: break-word; }
+    .section-num { font-size: 13px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--accent); flex-shrink: 0; }
+    p { margin: 0 0 12px; color: var(--text-secondary); overflow-wrap: break-word; }
+    p strong, li strong { color: var(--text-primary); font-weight: 600; }
+    ul { margin: 0 0 16px; padding-left: 20px; color: var(--text-secondary); }
+    ul:last-child { margin-bottom: 0; }
+    li { margin-bottom: 8px; overflow-wrap: break-word; }
+    li:last-child { margin-bottom: 0; }
+    .table-container { margin: 16px 0; border: 1px solid var(--hairline); border-radius: var(--radius-md); overflow-x: auto; max-width: 100%; background: var(--bg-surface); }
+    .policy-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.55; }
+    .policy-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .policy-table tbody, .policy-table tr, .policy-table td { display: block; width: 100%; }
+    .policy-table tr { padding: 12px 16px; border-bottom: 1px solid var(--hairline); }
+    .policy-table tr:last-child { border-bottom: none; }
+    .policy-table td { padding: 4px 0; text-align: left; vertical-align: top; color: var(--text-secondary); overflow-wrap: break-word; }
+    .policy-table td::before { content: attr(data-label); display: block; font-size: 12px; line-height: 16px; font-weight: 500; color: var(--text-muted); margin-bottom: 2px; }
+    .policy-table td[data-label="Category"] { padding-bottom: 8px; }
+    .policy-table td[data-label="Category"] strong { font-size: 15px; color: var(--text-primary); }
+    .contact-card { background: var(--bg-raised); border: 1px solid var(--hairline); border-radius: var(--radius-md); padding: 16px; margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .contact-row { min-width: 0; }
+    .contact-label { display: block; font-size: 12px; line-height: 16px; font-weight: 500; color: var(--text-muted); margin-bottom: 2px; }
+    .contact-value { font-size: 15px; line-height: 22px; font-weight: 500; color: var(--text-primary); overflow-wrap: anywhere; }
+    .contact-value a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 0; }
+    .back-top-row { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--hairline); display: flex; justify-content: flex-start; }
+    .back-top-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--hairline-strong); border-radius: var(--radius-sm); background: var(--bg-page); font-size: 14px; font-weight: 500; text-decoration: none; }
+    .back-top-link:hover { background: var(--bg-accent-soft); }
+    .site-footer { max-width: 1080px; margin: 0 auto; padding: 0 16px 32px; text-align: center; font-size: 13px; line-height: 20px; color: var(--text-muted); }
+    @media (min-width: 400px) { .meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 640px) {
+      .site-header { padding: 36px 24px 40px; }
+      h1 { font-size: 32px; line-height: 1.15; }
+      .layout-shell { padding: 24px 24px 48px; gap: 20px; }
+      .mobile-nav-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .doc-surface { padding: 24px 24px 32px; }
+      .policy-table thead { position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: normal; }
+      .policy-table tbody { display: table-row-group; }
+      .policy-table tr { display: table-row; padding: 0; }
+      .policy-table th, .policy-table td { display: table-cell; width: auto; padding: 12px 16px; border-bottom: 1px solid var(--hairline); text-align: left; vertical-align: top; }
+      .policy-table th { background: var(--bg-raised); font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-primary); }
+      .policy-table tbody tr:last-child td { border-bottom: none; }
+      .policy-table td::before { display: none; }
+      .policy-table td[data-label="Category"] { width: 24%; padding-bottom: 12px; }
+      .contact-card { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 20px; }
+      .contact-row-email { grid-column: 1 / -1; }
+      .contact-value a { min-height: 44px; padding: 8px 0; }
     }
-
-    @media (max-width: 600px) {
-      .hero {
-        padding: 32px 16px 40px;
-      }
-
-      .content-card {
-        padding: 22px 18px;
-      }
-
-      body {
-        font-size: 15px;
-      }
+    @media (min-width: 768px) { .meta-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+    @media (min-width: 960px) {
+      .site-header { padding: 44px 32px 44px; }
+      h1 { font-size: 36px; line-height: 1.15; }
+      .layout-shell { padding: 32px 32px 56px; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: start; }
+      .mobile-nav { display: none; }
+      .desktop-toc { display: block; position: sticky; top: 24px; background: var(--bg-surface); border: 1px solid var(--hairline); border-radius: var(--radius-md); padding: 16px; box-shadow: var(--shadow-card); }
+      .desktop-toc-title { margin: 0 0 8px; padding: 0 12px; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--text-muted); }
+      .desktop-toc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+      .desktop-toc-list .nav-link { min-height: 36px; padding: 8px 12px; }
+      .doc-surface { padding: 32px 32px; }
+      .contact-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr); }
+      .contact-row-email { grid-column: auto; }
+      section { padding-top: 32px; margin-top: 32px; }
+      .section-heading { font-size: 22px; }
+      .back-top-row { display: none; }
     }
-
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } a, .mobile-nav-chevron { transition: none; } }
     @media print {
-      body {
-        background: #ffffff;
-      }
-
-      .hero {
-        background: #ffffff;
-        color: #0f172a;
-        padding: 0 0 16px;
-        border-bottom: 2px solid #cbd5e1;
-      }
-
-      .hero-subtitle,
-      .brand-name,
-      .meta-label,
-      .meta-value,
-      .meta-value a {
-        color: #0f172a;
-      }
-
-      .toc-card {
-        display: none;
-      }
-
-      .page-shell {
-        grid-template-columns: 1fr;
-        margin: 16px 0;
-        padding: 0;
-      }
-
-      .content-card {
-        border: none;
-        box-shadow: none;
-        padding: 0;
-      }
+      body { background: #ffffff; color: #111827; }
+      .site-header { background: #ffffff; color: #111827; border-bottom: 2px solid #cbd5e1; padding: 0 0 16px; }
+      .brand-mark { background: #f5f7fa; border-color: #cbd5e1; }
+      .brand-publisher, .brand-release, h1, .header-summary, .meta-label, .meta-value, .meta-value a { color: #111827; }
+      .meta-item { background: #ffffff; border-color: #cbd5e1; }
+      .mobile-nav, .desktop-toc, .back-top-row { display: none; }
+      .layout-shell { display: block; padding: 16px 0; }
+      .doc-surface { border: none; box-shadow: none; padding: 0; }
     }
   </style>
 </head>
-<body>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="brand-row">
-        <div class="brand-badge" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+<body id="top">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-bar">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="7" y="2.5" width="10" height="19" rx="5" stroke="#cbd5e1" stroke-width="1.5" />
+            <path d="M7.8 14.5H16.2V16.5C16.2 18.8 14.3 20.7 12 20.7C9.7 20.7 7.8 18.8 7.8 16.5V14.5Z" fill="#0369a1" />
+            <rect x="7.8" y="10.2" width="8.4" height="4.3" fill="#38bdf8" />
           </svg>
         </div>
-        <div class="brand-name">SolankiSoftware &bull; Offline V1 Release</div>
+        <div class="brand-meta">
+          <p class="brand-publisher">SolankiSoftware</p>
+          <p class="brand-release">AquaSort &middot; Offline V1 Release</p>
+        </div>
       </div>
       <h1>Privacy Policy for AquaSort</h1>
-      <p class="hero-subtitle">
+      <p class="header-summary">
         This Privacy Policy explains how <strong>SolankiSoftware</strong> handles information in the
         <strong>AquaSort</strong> mobile puzzle game (Android package <code>com.solankisoftware.aquasort</code>,
         displayed on devices as <strong>Aqua Sort</strong>) for its offline, ad-free Version 1 (V1) release.
       </p>
       <div class="meta-grid">
-        <div class="meta-card">
-          <span class="meta-label">Application</span>
-          <span class="meta-value">AquaSort (v1.0.0)</span>
-        </div>
-        <div class="meta-card">
-          <span class="meta-label">Developer</span>
-          <span class="meta-value">SolankiSoftware</span>
-        </div>
-        <div class="meta-card">
-          <span class="meta-label">Effective Date</span>
-          <span class="meta-value">December 21, 2026</span>
-        </div>
-        <div class="meta-card">
-          <span class="meta-label">Support Email</span>
-          <span class="meta-value"><a href="mailto:solankisoftware1@gmail.com">solankisoftware1@gmail.com</a></span>
-        </div>
+        <div class="meta-item"><span class="meta-label">Application</span><span class="meta-value">AquaSort (v1.0.0)</span></div>
+        <div class="meta-item"><span class="meta-label">Developer</span><span class="meta-value">SolankiSoftware</span></div>
+        <div class="meta-item"><span class="meta-label">Effective date</span><span class="meta-value">December 21, 2026</span></div>
+        <div class="meta-item"><span class="meta-label">Support email</span><span class="meta-value"><a href="mailto:solankisoftware1@gmail.com">solankisoftware1@gmail.com</a></span></div>
       </div>
     </div>
   </header>
-
-  <div class="page-shell">
-    <nav class="toc-card" aria-label="Privacy Policy Sections">
-      <p class="toc-title">On This Page</p>
-      <ul class="toc-list">
-        <li><a href="#overview">1. Overview &amp; Offline Design</a></li>
-        <li><a href="#local-storage">2. Data Stored Locally</a></li>
-        <li><a href="#auto-backup">3. Android Auto Backup</a></li>
-        <li><a href="#ads-online-sdks">4. Ads &amp; Online Services</a></li>
-        <li><a href="#analytics">5. Analytics &amp; Crash Reporting</a></li>
-        <li><a href="#permissions">6. Device Permissions</a></li>
-        <li><a href="#sharing">7. Data Sharing</a></li>
-        <li><a href="#retention-deletion">8. Retention &amp; Deletion</a></li>
-        <li><a href="#children">9. Children's Privacy</a></li>
-        <li><a href="#security">10. Data Security</a></li>
-        <li><a href="#updates">11. Policy Updates</a></li>
-        <li><a href="#contact">12. Contact Us</a></li>
+  <div class="layout-shell">
+    <details class="mobile-nav">
+      <summary class="mobile-nav-trigger">
+        <span class="mobile-nav-label"><span>Jump to section</span><span class="mobile-nav-count">(12)</span></span>
+        <svg class="mobile-nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+      </summary>
+      <ul class="mobile-nav-list">
+        <li><a class="nav-link" href="#overview"><span class="nav-num">01</span><span>Overview &amp; Offline Design</span></a></li>
+        <li><a class="nav-link" href="#local-storage"><span class="nav-num">02</span><span>Data Stored Locally</span></a></li>
+        <li><a class="nav-link" href="#auto-backup"><span class="nav-num">03</span><span>Android Auto Backup</span></a></li>
+        <li><a class="nav-link" href="#ads-online-sdks"><span class="nav-num">04</span><span>Ads &amp; Online Services</span></a></li>
+        <li><a class="nav-link" href="#analytics"><span class="nav-num">05</span><span>Analytics &amp; Crash Reporting</span></a></li>
+        <li><a class="nav-link" href="#permissions"><span class="nav-num">06</span><span>Device Permissions</span></a></li>
+        <li><a class="nav-link" href="#sharing"><span class="nav-num">07</span><span>Data Sharing</span></a></li>
+        <li><a class="nav-link" href="#retention-deletion"><span class="nav-num">08</span><span>Retention &amp; Deletion</span></a></li>
+        <li><a class="nav-link" href="#children"><span class="nav-num">09</span><span>Children's Privacy</span></a></li>
+        <li><a class="nav-link" href="#security"><span class="nav-num">10</span><span>Data Security</span></a></li>
+        <li><a class="nav-link" href="#updates"><span class="nav-num">11</span><span>Policy Updates</span></a></li>
+        <li><a class="nav-link" href="#contact"><span class="nav-num">12</span><span>Contact Us</span></a></li>
+      </ul>
+    </details>
+    <nav class="desktop-toc" aria-label="Privacy Policy Sections">
+      <p class="desktop-toc-title">On this page</p>
+      <ul class="desktop-toc-list">
+        <li><a class="nav-link" href="#overview"><span class="nav-num">01</span><span>Overview &amp; Offline Design</span></a></li>
+        <li><a class="nav-link" href="#local-storage"><span class="nav-num">02</span><span>Data Stored Locally</span></a></li>
+        <li><a class="nav-link" href="#auto-backup"><span class="nav-num">03</span><span>Android Auto Backup</span></a></li>
+        <li><a class="nav-link" href="#ads-online-sdks"><span class="nav-num">04</span><span>Ads &amp; Online Services</span></a></li>
+        <li><a class="nav-link" href="#analytics"><span class="nav-num">05</span><span>Analytics &amp; Crash Reporting</span></a></li>
+        <li><a class="nav-link" href="#permissions"><span class="nav-num">06</span><span>Device Permissions</span></a></li>
+        <li><a class="nav-link" href="#sharing"><span class="nav-num">07</span><span>Data Sharing</span></a></li>
+        <li><a class="nav-link" href="#retention-deletion"><span class="nav-num">08</span><span>Retention &amp; Deletion</span></a></li>
+        <li><a class="nav-link" href="#children"><span class="nav-num">09</span><span>Children's Privacy</span></a></li>
+        <li><a class="nav-link" href="#security"><span class="nav-num">10</span><span>Data Security</span></a></li>
+        <li><a class="nav-link" href="#updates"><span class="nav-num">11</span><span>Policy Updates</span></a></li>
+        <li><a class="nav-link" href="#contact"><span class="nav-num">12</span><span>Contact Us</span></a></li>
       </ul>
     </nav>
-
-    <main class="content-card">
-      <div class="highlight-box">
-        <strong>Summary for AquaSort Offline V1</strong>
-        AquaSort V1 is an offline-only, ad-free puzzle game. It does not require sign-in or accounts, does not display
-        advertisements, does not collect personal details such as your name or email, and does not request Android's
-        <code>INTERNET</code> or Advertising ID (<code>AD_ID</code>) permissions. Your puzzle progress, virtual coins,
-        and settings are stored locally on your device.
+    <main class="doc-surface">
+      <div class="summary-callout">
+        <p class="summary-callout-title">Summary for AquaSort Offline V1</p>
+        <p>AquaSort V1 is an offline-only, ad-free puzzle game. It does not require sign-in or accounts, does not display advertisements, does not collect personal details such as your name or email, and does not request Android's <code>INTERNET</code> or Advertising ID (<code>AD_ID</code>) permissions. Your puzzle progress, virtual coins, and settings are stored locally on your device.</p>
       </div>
-
       <section id="overview">
-        <h2>1. Overview &amp; Offline V1 Design</h2>
-        <p>
-          <strong>SolankiSoftware</strong> builds and publishes <strong>AquaSort</strong> (<code>com.solankisoftware.aquasort</code>).
-          Version 1 is designed to run completely offline on your Android device across all 100 puzzle levels without
-          requiring an internet connection.
-        </p>
+        <h2 class="section-heading"><span class="section-num">01</span><span>Overview &amp; Offline V1 Design</span></h2>
+        <p><strong>SolankiSoftware</strong> builds and publishes <strong>AquaSort</strong> (<code>com.solankisoftware.aquasort</code>). Version 1 is designed to run completely offline on your Android device across all 100 puzzle levels without requiring an internet connection.</p>
         <ul>
           <li><strong>No accounts or registration:</strong> You can play immediately without creating an account, signing in, or providing a username, email address, phone number, or photo.</li>
-          <li><strong>Local profile display only:</strong> The in-game profile panel displays a standard local label (<em>Aqua Explorer</em>), an earned gameplay rank title based on completed levels, and your local level, star, streak, and coin counts. No user-entered personal fields exist.</li>
+          <li><strong>Local profile display only:</strong> The in-game profile panel displays a standard local label ("Aqua Explorer"), an earned gameplay rank title based on completed levels, and your local level, star, streak, and coin counts. No user-entered personal fields exist.</li>
           <li><strong>Offline rewards &amp; customization:</strong> Hints (one free hint per level plus coin hints), extra puzzle time via virtual coins, daily coin rewards, themes, bottle shapes, caps, bubble effects, backgrounds, and palettes work entirely offline using local device storage.</li>
-          <li><strong>Leaderboard status:</strong> Online leaderboards are not active in V1; the Leaderboard screen displays a <em>Coming Soon</em> notice.</li>
+          <li><strong>Leaderboard status:</strong> Online leaderboards are not active in V1; the Leaderboard screen displays a "Coming Soon" notice.</li>
         </ul>
       </section>
-
       <section id="local-storage">
-        <h2>2. Information Stored Locally on Your Device</h2>
-        <p>
-          To preserve your game progress between sessions, AquaSort saves non-personal gameplay state on your device in
-          a single JSON file named <code>aquasort_savedata.json</code> inside the app's private Android application
-          files directory (sandboxed internal storage).
-        </p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Stored Data Elements</th>
-                <th>Purpose</th>
-              </tr>
-            </thead>
+        <h2 class="section-heading"><span class="section-num">02</span><span>Information Stored Locally on Your Device</span></h2>
+        <p>To preserve your game progress between sessions, AquaSort saves non-personal gameplay state on your device in a single JSON file named <code>aquasort_savedata.json</code> inside the app's private Android application files directory (sandboxed internal storage).</p>
+        <div class="table-container">
+          <table class="policy-table">
+            <thead><tr><th>Category</th><th>Stored Data Elements</th><th>Purpose</th></tr></thead>
             <tbody>
-              <tr>
-                <td><strong>Puzzle Progress</strong></td>
-                <td>Current unlocked level, completed level numbers, star ratings per level, and rewarded level markers</td>
-                <td>Resume your campaign accurately across all 100 levels and prevent duplicate first-clear coin rewards.</td>
-              </tr>
-              <tr>
-                <td><strong>Gameplay Counters</strong></td>
-                <td>Total moves made, games played, current win streak, and best win streak</td>
-                <td>Show local player statistics and determine your local rank title.</td>
-              </tr>
-              <tr>
-                <td><strong>Virtual Economy</strong></td>
-                <td>Current coin balance, lifetime earned coins, daily coin reward calendar date (<code>YYYY-MM-DD</code>), and per-level hint counters</td>
-                <td>Track earned coins, enforce daily reward availability, and manage free/coin hints and extra-time uses.</td>
-              </tr>
-              <tr>
-                <td><strong>Visual Customizations</strong></td>
-                <td>Selected and unlocked themes, bottle styles, caps, bubble effects, backgrounds, and color palettes</td>
-                <td>Remember the cosmetic items you have unlocked and equipped.</td>
-              </tr>
-              <tr>
-                <td><strong>App Settings</strong></td>
-                <td>Sound effects toggle and haptic feedback toggle</td>
-                <td>Respect your local audio and vibration preferences.</td>
-              </tr>
+              <tr><td data-label="Category"><strong>Puzzle Progress</strong></td><td data-label="Stored Data Elements">Current unlocked level, completed level numbers, star ratings per level, and rewarded level markers</td><td data-label="Purpose">Resume your campaign accurately across all 100 levels and prevent duplicate first-clear coin rewards.</td></tr>
+              <tr><td data-label="Category"><strong>Gameplay Counters</strong></td><td data-label="Stored Data Elements">Total moves made, games played, current win streak, and best win streak</td><td data-label="Purpose">Show local player statistics and determine your local rank title.</td></tr>
+              <tr><td data-label="Category"><strong>Virtual Economy</strong></td><td data-label="Stored Data Elements">Current coin balance, lifetime earned coins, daily coin reward calendar date (<code>YYYY-MM-DD</code>), and per-level hint counters</td><td data-label="Purpose">Track earned coins, enforce daily reward availability, and manage free/coin hints and extra-time uses.</td></tr>
+              <tr><td data-label="Category"><strong>Visual Customizations</strong></td><td data-label="Stored Data Elements">Selected and unlocked themes, bottle styles, caps, bubble effects, backgrounds, and color palettes</td><td data-label="Purpose">Remember the cosmetic items you have unlocked and equipped.</td></tr>
+              <tr><td data-label="Category"><strong>App Settings</strong></td><td data-label="Stored Data Elements">Sound effects toggle and haptic feedback toggle</td><td data-label="Purpose">Respect your local audio and vibration preferences.</td></tr>
             </tbody>
           </table>
         </div>
-        <p>
-          <strong>Files not created in V1:</strong> Because AquaSort V1 includes no Firebase Auth or online sync
-          features, no authentication file (<code>aquasort_auth.json</code>) or cloud sync queue file
-          (<code>aquasort_sync_queue.json</code>) is initialized or written during V1 gameplay.
-        </p>
-        <p>
-          <strong>No personal information requested:</strong> AquaSort does not collect or store your real name, email
-          address, postal address, phone number, contacts, calendar, photos, precise or approximate GPS location, or
-          government identifiers.
-        </p>
+        <p><strong>Files not created in V1:</strong> Because AquaSort V1 includes no Firebase Auth or online sync features, no authentication file (<code>aquasort_auth.json</code>) or cloud sync queue file (<code>aquasort_sync_queue.json</code>) is initialized or written during V1 gameplay.</p>
+        <p><strong>No personal information requested:</strong> AquaSort does not collect or store your real name, email address, postal address, phone number, contacts, calendar, photos, precise or approximate GPS location, or government identifiers.</p>
       </section>
-
       <section id="auto-backup">
-        <h2>3. Android Auto Backup</h2>
-        <p>
-          In V1, Android Auto Backup is left at Android's standard default setting (enabled where supported by the user's
-          Android operating system). If you have enabled device backup on your Android device, Android's built-in backup
-          service may back up the app's private data directory—including <code>aquasort_savedata.json</code>—to your
-          personal Google backup storage so your puzzle progress can restore when you reinstall on a compatible device.
-        </p>
-        <p>
-          Any operating-system backup is governed by Google's Android privacy settings and your device configuration.
-          <strong>SolankiSoftware</strong> does not operate backup servers and cannot view, retrieve, or access data in
-          your Google Android Backup.
-        </p>
+        <h2 class="section-heading"><span class="section-num">03</span><span>Android Auto Backup</span></h2>
+        <p>In V1, Android Auto Backup is left at Android's standard default setting (enabled where supported by the user's Android operating system). If you have enabled device backup on your Android device, Android's built-in backup service may back up the app's private data directory—including <code>aquasort_savedata.json</code>—to your personal Google backup storage so your puzzle progress can restore when you reinstall on a compatible device.</p>
+        <p>Any operating-system backup is governed by Google's Android privacy settings and your device configuration. <strong>SolankiSoftware</strong> does not operate backup servers and cannot view, retrieve, or access data in your Google Android Backup.</p>
       </section>
-
       <section id="ads-online-sdks">
-        <h2>4. Advertising &amp; Online Services (Not Included in V1)</h2>
-        <p>
-          <strong>No advertising SDKs or ads in V1:</strong> AquaSort V1 does not bundle Google Mobile Ads
-          (<code>google_mobile_ads</code>) or any third-party ad network SDK. The app displays <strong>zero</strong>
-          banner, interstitial, or rewarded video advertisements (including zero test ads) and makes no ad requests.
-        </p>
-        <p>
-          <strong>No Firebase or online backend SDKs in V1:</strong> Firebase Core, Firebase Authentication, Cloud
-          Firestore, Cloud Functions, and the Google Services Gradle plugin are not included in the V1 release build. The
-          app performs no online sign-in, no cloud reads or writes, and no remote API requests.
-        </p>
-        <div class="note-box">
-          <strong>Clean Offline Release Build:</strong> Only Flutter's core runtime, UI libraries, and local audio playback
-          for bundled game sound effects are compiled into the V1 release build. Neither <code>INTERNET</code> nor
-          Advertising ID (<code>AD_ID</code>) permissions exist in the V1 release Android manifest.
-        </div>
+        <h2 class="section-heading"><span class="section-num">04</span><span>Advertising &amp; Online Services (Not Included in V1)</span></h2>
+        <p><strong>No advertising SDKs or ads in V1:</strong> AquaSort V1 does not bundle Google Mobile Ads (<code>google_mobile_ads</code>) or any third-party ad network SDK. The app displays <strong>zero</strong> banner, interstitial, or rewarded video advertisements (including zero test ads) and makes no ad requests.</p>
+        <p><strong>No Firebase or online backend SDKs in V1:</strong> Firebase Core, Firebase Authentication, Cloud Firestore, Cloud Functions, and the Google Services Gradle plugin are not included in the V1 release build. The app performs no online sign-in, no cloud reads or writes, and no remote API requests.</p>
+        <div class="note-callout"><p><strong>Clean Offline Release Build:</strong> Only Flutter's core runtime, UI libraries, and local audio playback for bundled game sound effects are compiled into the V1 release build. Neither <code>INTERNET</code> nor Advertising ID (<code>AD_ID</code>) permissions exist in the V1 release Android manifest.</p></div>
       </section>
-
       <section id="analytics">
-        <h2>5. Analytics &amp; Crash Reporting</h2>
-        <p>
-          AquaSort V1 does <strong>not</strong> include Firebase Analytics, Google Analytics, Crashlytics, Sentry, or any
-          third-party telemetry, behavioral tracking, session recording, or remote diagnostics SDKs.
-        </p>
+        <h2 class="section-heading"><span class="section-num">05</span><span>Analytics &amp; Crash Reporting</span></h2>
+        <p>AquaSort V1 does <strong>not</strong> include Firebase Analytics, Google Analytics, Crashlytics, Sentry, or any third-party telemetry, behavioral tracking, session recording, or remote diagnostics SDKs.</p>
       </section>
-
       <section id="permissions">
-        <h2>6. Device Permissions</h2>
-        <p>
-          According to the V1 release Android manifest for <code>com.solankisoftware.aquasort</code>, AquaSort requests
-          only the minimal system permissions required for local gameplay:
-        </p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Android Permission / Declaration</th>
-                <th>Purpose</th>
-              </tr>
-            </thead>
+        <h2 class="section-heading"><span class="section-num">06</span><span>Device Permissions</span></h2>
+        <p>According to the V1 release Android manifest for <code>com.solankisoftware.aquasort</code>, AquaSort requests only the minimal system permissions required for local gameplay:</p>
+        <div class="table-container">
+          <table class="policy-table">
+            <thead><tr><th>Android Permission / Declaration</th><th>Purpose</th></tr></thead>
             <tbody>
-              <tr>
-                <td><code>android.permission.VIBRATE</code></td>
-                <td>Provides optional tactile haptic feedback during bottle selection, pouring, and level completion. Can be switched off anytime in Settings.</td>
-              </tr>
-              <tr>
-                <td><code>com.solankisoftware.aquasort.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td>
-                <td>Standard AndroidX internal signature permission restricting broadcast receivers inside the app process; does not grant access to user data.</td>
-              </tr>
+              <tr><td data-label="Permission"><code>android.permission.VIBRATE</code></td><td data-label="Purpose">Provides optional tactile haptic feedback during bottle selection, pouring, and level completion. Can be switched off anytime in Settings.</td></tr>
+              <tr><td data-label="Permission"><code>com.solankisoftware.aquasort.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td data-label="Purpose">Standard AndroidX internal signature permission restricting broadcast receivers inside the app process; does not grant access to user data.</td></tr>
             </tbody>
           </table>
         </div>
-        <p>
-          AquaSort V1 does <strong>not</strong> declare <code>android.permission.INTERNET</code>,
-          <code>android.permission.ACCESS_NETWORK_STATE</code>, <code>com.google.android.gms.permission.AD_ID</code>,
-          <code>ACCESS_ADSERVICES_*</code>, location, camera, microphone, contacts, or external storage permissions.
-          Audio effects play strictly from local bundled <code>.wav</code> game assets.
-        </p>
+        <p>AquaSort V1 does <strong>not</strong> declare <code>android.permission.INTERNET</code>, <code>android.permission.ACCESS_NETWORK_STATE</code>, <code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>, location, camera, microphone, contacts, or external storage permissions. Audio effects play strictly from local bundled <code>.wav</code> game assets.</p>
       </section>
-
       <section id="sharing">
-        <h2>7. Data Sharing &amp; Sale of Information</h2>
-        <p>
-          <strong>SolankiSoftware</strong> does not sell, rent, trade, or transfer your personal data or gameplay data to
-          advertisers, data brokers, or third parties. Because AquaSort V1 runs offline on your device without transmitting
-          player telemetry, no gameplay data is sent to <strong>SolankiSoftware</strong> or third-party analytics or ad
-          partners.
-        </p>
+        <h2 class="section-heading"><span class="section-num">07</span><span>Data Sharing &amp; Sale of Information</span></h2>
+        <p><strong>SolankiSoftware</strong> does not sell, rent, trade, or transfer your personal data or gameplay data to advertisers, data brokers, or third parties. Because AquaSort V1 runs offline on your device without transmitting player telemetry, no gameplay data is sent to <strong>SolankiSoftware</strong> or third-party analytics or ad partners.</p>
       </section>
-
       <section id="retention-deletion">
-        <h2>8. Data Retention &amp; How to Delete Your Data</h2>
-        <p>
-          Your local save file remains on your device for as long as AquaSort is installed or until you reset or delete
-          it. Because SolankiSoftware stores no copy on external servers, you have full control over your data directly on
-          your device:
-        </p>
+        <h2 class="section-heading"><span class="section-num">08</span><span>Data Retention &amp; How to Delete Your Data</span></h2>
+        <p>Your local save file remains on your device for as long as AquaSort is installed or until you reset or delete it. Because SolankiSoftware stores no copy on external servers, you have full control over your data directly on your device:</p>
         <ul>
-          <li>
-            <strong>Reset progress inside the app:</strong> Open <strong>Settings &rarr; Reset Progress</strong> in
-            AquaSort and confirm <strong>RESET</strong>. This resets your level progress, completed levels, stars,
-            streaks, daily claim date, coin balance, and earned/purchased customizations back to a fresh Level 1,
-            0-coin starting state (local sound and haptic preferences are kept unless you clear app storage or
-            uninstall).
-          </li>
-          <li>
-            <strong>Delete all local app data via Android Settings:</strong> Go to Android
-            <strong>Settings &rarr; Apps &rarr; Aqua Sort &rarr; Storage &amp; cache &rarr; Clear storage</strong> (or
-            <em>Clear data</em>). This permanently removes the entire local sandbox, including
-            <code>aquasort_savedata.json</code> and preferences.
-          </li>
-          <li>
-            <strong>Uninstall the app:</strong> Uninstalling AquaSort deletes all locally stored application files from
-            your device's internal app sandbox.
-          </li>
-          <li>
-            <strong>Manage or remove Android Auto Backup copies:</strong> If you use Google Android device backup, you
-            can disable backups or delete backed-up device app data through your Android device's
-            <strong>Settings &rarr; Google &rarr; Backup</strong> settings or Google Account controls.
-          </li>
-          <li>
-            <strong>Email support:</strong> If you have questions about your privacy or deletion steps, contact
-            <a href="mailto:solankisoftware1@gmail.com">solankisoftware1@gmail.com</a>.
-          </li>
+          <li><strong>Reset progress inside the app:</strong> Open <strong>Settings &rarr; Reset Progress</strong> in AquaSort and confirm <strong>RESET</strong>. This resets your level progress, completed levels, stars, streaks, daily claim date, coin balance, and earned/purchased customizations back to a fresh Level 1, 0-coin starting state (local sound and haptic preferences are kept unless you clear app storage or uninstall).</li>
+          <li><strong>Delete all local app data via Android Settings:</strong> Go to Android <strong>Settings &rarr; Apps &rarr; Aqua Sort &rarr; Storage &amp; cache &rarr; Clear storage</strong> (or "Clear data"). This permanently removes the entire local sandbox, including <code>aquasort_savedata.json</code> and preferences.</li>
+          <li><strong>Uninstall the app:</strong> Uninstalling AquaSort deletes all locally stored application files from your device's internal app sandbox.</li>
+          <li><strong>Manage or remove Android Auto Backup copies:</strong> If you use Google Android device backup, you can disable backups or delete backed-up device app data through your Android device's <strong>Settings &rarr; Google &rarr; Backup</strong> settings or Google Account controls.</li>
+          <li><strong>Email support:</strong> If you have questions about your privacy or deletion steps, contact <a href="mailto:solankisoftware1@gmail.com">solankisoftware1@gmail.com</a>.</li>
         </ul>
       </section>
-
       <section id="children">
-        <h2>9. Children's Privacy</h2>
-        <p>
-          AquaSort is designed for a broad mixed audience including children, teenagers, and adults. In this offline,
-          ad-free V1 release:
-        </p>
+        <h2 class="section-heading"><span class="section-num">09</span><span>Children's Privacy</span></h2>
+        <p>AquaSort is designed for a broad mixed audience including children, teenagers, and adults. In this offline, ad-free V1 release:</p>
         <ul>
           <li>We do not knowingly collect, solicit, or store personal information from children or adults.</li>
           <li>The app contains no account registration, no user-generated chat or social sharing, no behavioral profiling, and no advertisements.</li>
           <li>Parents and guardians can inspect or delete all local game data at any time using the in-app <strong>Reset Progress</strong> option or Android app storage controls, or contact <a href="mailto:solankisoftware1@gmail.com">solankisoftware1@gmail.com</a> with any concerns.</li>
         </ul>
       </section>
-
       <section id="security">
-        <h2>10. Data Security</h2>
-        <p>
-          Local save data (<code>aquasort_savedata.json</code>) is written atomically inside Android's application-private
-          storage sandbox, which prevents unrelated apps from reading it under standard Android security protections.
-          Because V1 operates offline without network transmission, gameplay progress is not exposed over public networks.
-          However, no local device storage can be guaranteed impenetrable if your physical device is unlocked, rooted, or
-          compromised.
-        </p>
+        <h2 class="section-heading"><span class="section-num">10</span><span>Data Security</span></h2>
+        <p>Local save data (<code>aquasort_savedata.json</code>) is written atomically inside Android's application-private storage sandbox, which prevents unrelated apps from reading it under standard Android security protections. Because V1 operates offline without network transmission, gameplay progress is not exposed over public networks. However, no local device storage can be guaranteed impenetrable if your physical device is unlocked, rooted, or compromised.</p>
       </section>
-
       <section id="updates">
-        <h2>11. Changes to This Privacy Policy</h2>
-        <p>
-          We may update this Privacy Policy if future versions of AquaSort introduce new capabilities—such as online
-          leaderboards, cloud backups, or advertisements. Before any online or ad-supported feature is enabled in a future
-          update, we will update this Privacy Policy, revise the Effective Date above, and ensure required consents or
-          age-appropriate protections are in place.
-        </p>
+        <h2 class="section-heading"><span class="section-num">11</span><span>Changes to This Privacy Policy</span></h2>
+        <p>We may update this Privacy Policy if future versions of AquaSort introduce new capabilities—such as online leaderboards, cloud backups, or advertisements. Before any online or ad-supported feature is enabled in a future update, we will update this Privacy Policy, revise the Effective Date above, and ensure required consents or age-appropriate protections are in place.</p>
       </section>
-
       <section id="contact">
-        <h2>12. Contact Us</h2>
+        <h2 class="section-heading"><span class="section-num">12</span><span>Contact Us</span></h2>
         <p>If you have questions, requests, or privacy feedback regarding AquaSort, please contact the developer:</p>
-        <div class="contact-panel">
-          <p><strong>Developer:</strong> SolankiSoftware</p>
-          <p><strong>Application:</strong> AquaSort (<code>com.solankisoftware.aquasort</code>)</p>
-          <p><strong>Email:</strong> <a href="mailto:solankisoftware1@gmail.com">solankisoftware1@gmail.com</a></p>
+        <div class="contact-card">
+          <div class="contact-row"><span class="contact-label">Developer</span><span class="contact-value">SolankiSoftware</span></div>
+          <div class="contact-row"><span class="contact-label">Application</span><span class="contact-value">AquaSort (<code>com.solankisoftware.aquasort</code>)</span></div>
+          <div class="contact-row contact-row-email"><span class="contact-label">Email</span><span class="contact-value"><a href="mailto:solankisoftware1@gmail.com">solankisoftware1@gmail.com</a></span></div>
         </div>
       </section>
+      <div class="back-top-row">
+        <a class="back-top-link" href="#top">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15" /></svg>
+          <span>Back to top</span>
+        </a>
+      </div>
     </main>
   </div>
-
-  <footer>
-    &copy; 2026 SolankiSoftware. Privacy Policy for AquaSort (Offline V1).
-  </footer>
+  <footer class="site-footer">&copy; 2026 SolankiSoftware. Privacy Policy for AquaSort (Offline V1).</footer>
 </body>
 </html>
